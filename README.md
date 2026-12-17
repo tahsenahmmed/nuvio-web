@@ -43,3 +43,5 @@ field for field. The home layout and collections are read-only here: this
 client never pushes them, so it cannot overwrite what another device saved.
 See [ARCHITECTURE.md](./ARCHITECTURE.md) for the full design and limitations.
 
+
+GitHub Pages deployment is built by the GitHub Actions workflow in `.github/workflows/pages.yml`; set Pages source to GitHub Actions.
